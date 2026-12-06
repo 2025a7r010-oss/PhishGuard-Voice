@@ -1,0 +1,40 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Local SQLite databases & private user data
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+*.db
+*.sqlite
+*.sqlite3
+
+# Secrets, environment variables & credentials
+.env
+.env.*
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# Temporary / sample audio recordings
+*.wav
+*.mp3
+*.m4a
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.agents/
